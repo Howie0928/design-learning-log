@@ -17,5 +17,20 @@
     <h2>5 週後我要做到</h2>
     <p>做出兩張活動海報</p>
   </section>
+
+  <section>
+    <button id="done-btn" type="button">今天練習完成</button>
+    <ul id="log"></ul>
+  </section>
+
+  <script>
+    const btn = document.getElementById('done-btn');
+    const log = document.getElementById('log');
+    btn.addEventListener('click', () => {
+      const li = document.createElement('li');
+      li.textContent = new Date().toLocaleDateString('zh-TW') + ' 練習完成 ✔';
+      log.appendChild(li);
+    });
+  </script>
 </body>
 </html>
